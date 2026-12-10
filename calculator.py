@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """A simple command-line calculator.
 
 Supports +, -, *, /, //, %, ** and parentheses.
